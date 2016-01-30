@@ -49,6 +49,7 @@
 
 ## v0.6
 * DataGrid
+* Charts start
 
 ## v0.7
 * DataTable with basic features
