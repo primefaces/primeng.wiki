@@ -1,0 +1,66 @@
+#Project Plan
+
+## v0.1 - 01 Feb 2016
+* Accordion
+* Button
+* Checkbox
+* Dialog
+* Fieldset
+* Galleria
+* Grid CSS
+* InputText
+* InputTextarea
+* Panel
+* Password
+* RadioButton
+* Rating
+* Spinner
+* TabView
+* ToggleButton
+
+## v0.2 - 10 Feb 2016
+* Listbox
+* Messages
+* Growl
+* Dropdown
+* InputSwitch
+
+## v0.3
+* Menu
+* Breadcrumb
+* SlideMenu
+* Menubar
+* TieredMenu
+
+## v0.4
+* Lightbox
+* Carousel
+* ProgressBar
+* MultiSelectListbox
+* Datepicker
+* Slider
+
+## v0.5
+* AutoComplete
+* Notify
+* Tooltip
+* PickList
+* OrderList
+
+## v0.6
+* DataGrid
+
+## v0.7
+* DataTable with basic features
+
+## v0.8
+* Tree
+* TreeTable
+
+## v0.9
+* DataScroller
+* Charts
+
+## v1.0 - Mid Spring 2016
+* No new components
+
