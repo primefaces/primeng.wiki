@@ -60,7 +60,7 @@
 
 ## v0.9
 * DataScroller
-* Charts
+* DataList
 
 ## v1.0 - Mid Spring 2016
 * No new components
