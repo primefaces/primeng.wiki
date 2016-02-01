@@ -32,12 +32,13 @@
 * SlideMenu
 * Menubar
 * TieredMenu
+* Datepicker
 
 ## v0.4
 * Lightbox
 * ProgressBar
 * MultiSelectListbox
-* Datepicker
+* Editor
 * Slider
 
 ## v0.5
