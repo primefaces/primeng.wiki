@@ -24,6 +24,7 @@
 * Growl
 * Dropdown
 * InputSwitch
+* Carousel
 
 ## v0.3
 * Menu
@@ -34,7 +35,6 @@
 
 ## v0.4
 * Lightbox
-* Carousel
 * ProgressBar
 * MultiSelectListbox
 * Datepicker
