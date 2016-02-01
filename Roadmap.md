@@ -25,6 +25,7 @@
 * Dropdown
 * InputSwitch
 * Carousel
+* Datepicker
 
 ## v0.3
 * Menu
@@ -32,7 +33,6 @@
 * SlideMenu
 * Menubar
 * TieredMenu
-* Datepicker
 
 ## v0.4
 * Lightbox
