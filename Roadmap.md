@@ -25,7 +25,8 @@
 * Dropdown
 * InputSwitch
 * Carousel
-* Datepicker
+* Calendar
+* SelectButton
 
 ## v0.3
 * Menu
@@ -33,6 +34,7 @@
 * SlideMenu
 * Menubar
 * TieredMenu
+* TabMenu
 
 ## v0.4
 * Lightbox
@@ -47,6 +49,7 @@
 * Tooltip
 * PickList
 * OrderList
+* InputMask
 
 ## v0.6
 * DataGrid
