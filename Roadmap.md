@@ -18,7 +18,7 @@
 * TabView
 * ToggleButton
 
-## v0.2 - 10 Feb 2016
+## v0.2 - 08 Feb 2016
 * Listbox
 * Messages
 * Growl
