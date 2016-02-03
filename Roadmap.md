@@ -29,6 +29,7 @@
 * SelectButton
 
 ## v0.3
+* Charts
 * Menu
 * Breadcrumb
 * SlideMenu
