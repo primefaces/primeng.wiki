@@ -30,12 +30,6 @@
 
 ## v0.3
 * Charts
-* Menu
-* Breadcrumb
-* SlideMenu
-* Menubar
-* TieredMenu
-* TabMenu
 
 ## v0.4
 * Lightbox
@@ -43,6 +37,12 @@
 * MultiSelectListbox
 * Editor
 * Slider
+* Menu
+* Breadcrumb
+* SlideMenu
+* Menubar
+* TieredMenu
+* TabMenu
 
 ## v0.5
 * AutoComplete
@@ -54,7 +54,6 @@
 
 ## v0.6
 * DataGrid
-* Charts start
 
 ## v0.7
 * DataTable with basic features
