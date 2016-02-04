@@ -27,13 +27,13 @@
 * Carousel
 * Calendar
 * SelectButton
+* ProgressBar
 
 ## v0.3
 * Charts
 
 ## v0.4
 * Lightbox
-* ProgressBar
 * MultiSelectListbox
 * Editor
 * Slider
