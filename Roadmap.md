@@ -54,6 +54,7 @@
 
 ## v0.6
 * DataGrid
+* DataList
 
 ## v0.7
 * DataTable with basic features
@@ -64,7 +65,6 @@
 
 ## v0.9
 * DataScroller
-* DataList
 
 ## v1.0 - Mid Spring 2016
 * No new components
