@@ -33,18 +33,19 @@
 * Charts
 
 ## v0.4
-* Lightbox
-* MultiSelectListbox
-* Editor
-* Slider
 * Menu
 * Breadcrumb
 * SlideMenu
 * Menubar
 * TieredMenu
 * TabMenu
+* MegaMenu
 
 ## v0.5
+* Lightbox
+* MultiSelectListbox
+* Editor
+* Slider
 * AutoComplete
 * Notify
 * Tooltip
