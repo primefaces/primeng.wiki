@@ -68,5 +68,5 @@
 * DataScroller
 
 ## v1.0 - Mid Spring 2016
-* No new components
+* No new components, to be focused on quality.
 
