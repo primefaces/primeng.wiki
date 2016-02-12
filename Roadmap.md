@@ -40,12 +40,12 @@
 * TieredMenu
 * TabMenu
 * MegaMenu
+* Slider
+* Lightbox
 
 ## v0.5
-* Lightbox
 * MultiSelectListbox
 * Editor
-* Slider
 * AutoComplete
 * Notify
 * Tooltip
