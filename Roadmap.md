@@ -38,35 +38,38 @@
 * SlideMenu
 * Menubar
 * TieredMenu
-* TabMenu
+* PanelMenu
 * MegaMenu
 * Slider
 * Lightbox
+* Paginator
 
 ## v0.5
-* MultiSelectListbox
-* Editor
-* AutoComplete
-* Notify
-* Tooltip
-* PickList
-* OrderList
-* InputMask
+* DataTable
 
 ## v0.6
-* DataGrid
-* DataList
+* PickList
+* OrderList
 
 ## v0.7
-* DataTable with basic features
+* DataGrid
+* DataList
+* DataScroller
 
 ## v0.8
 * Tree
-* TreeTable
 
 ## v0.9
-* DataScroller
+* TreeTable
+* AutoComplete
 
 ## v1.0 - Mid Spring 2016
 * No new components, to be focused on quality.
+
+Not categorized yet;
+* MultiSelectListbox
+* Editor
+* Notify
+* Tooltip
+* InputMask
 
