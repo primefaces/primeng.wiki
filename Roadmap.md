@@ -50,6 +50,7 @@
 ## v0.6
 * PickList
 * OrderList
+* Schedule
 
 ## v0.7
 * DataGrid
