@@ -1,6 +1,6 @@
 #Project Plan
 
-## v0.1 - 01 Feb 2016
+## v0.1
 * Accordion
 * Button
 * Checkbox
@@ -18,7 +18,7 @@
 * TabView
 * ToggleButton
 
-## v0.2 - 08 Feb 2016
+## v0.2
 * Listbox
 * Messages
 * Growl
@@ -46,6 +46,7 @@
 
 ## v0.5
 * DataTable
+* CodeHighlighter
 
 ## v0.6
 * PickList
