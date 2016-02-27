@@ -60,9 +60,9 @@
 
 ## v0.8
 * Tree
+* TreeTable
 
 ## v0.9
-* TreeTable
 * AutoComplete
 
 ## v1.0 - Mid Spring 2016
