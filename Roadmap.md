@@ -61,16 +61,19 @@
 ## v0.8
 * Tree
 * TreeTable
+* Terminal
 
 ## v0.9
 * AutoComplete
+* HTML Editor
 
 ## v1.0 - Mid Spring 2016
 * No new components, to be focused on quality.
 
 Not categorized yet;
+* Drag Drop
+* FileUpload
 * MultiSelectListbox
-* Editor
 * Notify
 * Tooltip
 * InputMask
