@@ -63,6 +63,7 @@
 * TreeTable
 * Terminal
 * SplitButton
+* OverlayPanel
 
 ## v0.9
 * AutoComplete
