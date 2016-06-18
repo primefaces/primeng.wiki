@@ -9,25 +9,22 @@ PrimeNG package.json configuration is in distribution mode by default, meaning t
 Your clone has a package.json at the root folder, remove the peerDependencies section and replace it with the following so that the npm can download the required dependencies to run the showcase.
 
 ```js
-  "dependencies": {
-    "@angular/common":  "2.0.0-rc.1",
-    "@angular/compiler":  "2.0.0-rc.1",
-    "@angular/core":  "2.0.0-rc.1",
-    "@angular/http":  "2.0.0-rc.1",
-    "@angular/platform-browser":  "2.0.0-rc.1",
-    "@angular/platform-browser-dynamic":  "2.0.0-rc.1",
-    "@angular/router":  "2.0.0-rc.1",
-    "@angular/router-deprecated":  "2.0.0-rc.1",
-    "@angular/upgrade":  "2.0.0-rc.1",
-    
-    "systemjs": "0.19.27",
-    "es6-shim": "^0.35.0",
-    "reflect-metadata": "^0.1.3",
-    "rxjs": "5.0.0-beta.6",
-    "zone.js": "^0.6.12",
-
-    "angular2-in-memory-web-api": "0.0.7",
-    "primeui": "4.1.9"
+    "dependencies": {
+      "@angular/common": "2.0.0-rc.2",
+      "@angular/compiler": "2.0.0-rc.2",
+      "@angular/core": "2.0.0-rc.2",
+      "@angular/http": "2.0.0-rc.2",
+      "@angular/platform-browser": "2.0.0-rc.2",
+      "@angular/platform-browser-dynamic": "2.0.0-rc.2",
+      "@angular/router": "3.0.0-alpha.6",
+      "@angular/upgrade":  "2.0.0-rc.2",
+      "systemjs": "0.19.31",
+      "core-js": "^2.4.0",
+      "reflect-metadata": "^0.1.3",
+      "rxjs": "5.0.0-beta.6",
+      "zone.js": "^0.6.12",
+      "angular2-in-memory-web-api": "0.0.7",
+      "primeui": "^4.1.12"
   },
 ```
 
