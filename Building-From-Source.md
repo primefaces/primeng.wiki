@@ -18,7 +18,6 @@ Your clone has a package.json at the root folder, remove the peerDependencies se
       "@angular/platform-browser":  "2.0.0-rc.3",
       "@angular/platform-browser-dynamic":  "2.0.0-rc.3",
       "@angular/router":  "3.0.0-alpha.6",
-      "@angular/router-deprecated":  "2.0.0-rc.3",
       "@angular/upgrade":  "2.0.0-rc.3",
       "systemjs": "0.19.31",
       "core-js": "^2.4.0",
