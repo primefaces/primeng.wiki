@@ -22,7 +22,6 @@ Your clone has a package.json at the root folder, remove the peerDependencies se
     "core-js": "^2.4.1",
     "reflect-metadata": "^0.1.3",
     "rxjs": "5.0.0-beta.12",
-    "systemjs": "0.19.27",
     "zone.js": "^0.6.23",
     "angular2-in-memory-web-api": "0.0.20"
   },
