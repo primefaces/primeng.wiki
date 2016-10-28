@@ -30,10 +30,9 @@ Your clone has a package.json at the root folder, remove the peerDependencies se
 
 Then run the following commands in order;
 
-* `npm install`
-* `tsc -w`
-*  gulp build
-* `webpack-dev-server`
+* `npm install` - Downloads the dependencies
+* `gulp build`  - Creates resource bundle for css
+* `webpack-dev-server` - Compiles the typescript in watch mode and starts the development server
 
 Navigate to http://localhost:8080/webpack-dev-server/
 
