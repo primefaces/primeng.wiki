@@ -32,8 +32,8 @@ Then run the following commands in order;
 
 * `npm install` - Downloads the dependencies
 * `gulp build`  - Creates resource bundle for css
-* `webpack-dev-server` - Compiles the typescript in watch mode and starts the development server
+* `npm start`   - Runs the development server
 
-Navigate to http://localhost:8080/webpack-dev-server/
+Navigate to http://localhost:8080/
 
 Now you'll be able to make changes to PrimeNG components and hopefully provide pull requests to contribute.
