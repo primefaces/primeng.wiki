@@ -1,12 +1,17 @@
-#Components
+#New Components
+* Chips
+* Captcha
+* Spreadsheet
+* ColorPicker
+* Splitter
 
-### Calendar
-* Allow binding string values by parsing the string value to date on writeValue and add dataType="date|string" property
-to define the data type to write back
+#Existing Components
 
 ### DataTable
-* Use metakey for multiple selection and for touch enabled devices use tap
-* Navigation for editable cells using tab key
+* Resize+Scroll support
+* Accessibility Review
+* More export options
+* Row grouping
 
 ### Bootstrap
 PrimeNG does not use bootstrap however we have a bootstrap theme and also need to make sure components do not break when bootstrap css is included on page.
@@ -15,6 +20,17 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 
 ### Dropdown
 * Keyboard based search to highlight an item based on intervals between typing.
+
+### Tree
+* DragDrop
+* Scrolling
+* Checkbox selection
+
+### TreeTable
+* Sorting
+* Cell Editing
+* Scrolling
+* Resizable Columns
 
 # Premium Layouts
 * CLI integration documentation for Ultima
