@@ -13,6 +13,7 @@
 * More export options
 * Row grouping
 * State saving featuring across views
+* Custom filter elements
 
 ### Dialog
 * Minimize and Maximize
