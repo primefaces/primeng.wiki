@@ -14,6 +14,10 @@
 * Row grouping
 * State saving featuring across views
 
+### Dialog
+* Minimize and Maximize
+* Auto width
+
 ### Bootstrap
 PrimeNG does not use bootstrap however we have a bootstrap theme and also need to make sure components do not break when bootstrap css is included on page.
 * Check all components when bootstrap is included on page
