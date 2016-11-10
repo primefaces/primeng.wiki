@@ -1,1 +1,1 @@
-Welcome to the Prime wiki!
+Welcome to the PrimeNG wiki!
