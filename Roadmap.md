@@ -10,7 +10,7 @@
 ### DataTable
 * Resize+Scroll support
 * Accessibility Review
-* More export options
+* More export options like pdf and excel
 * Row grouping
 * State saving featuring across views
 * Custom filter elements
@@ -26,6 +26,12 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 
 ### Dropdown
 * Keyboard based search to highlight an item based on intervals between typing.
+
+### OrderList
+* Reorder event callback
+
+### PickList
+* Reorder event callback
 
 ### Tree
 * DragDrop
