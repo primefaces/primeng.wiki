@@ -4,6 +4,7 @@
 * Spreadsheet
 * ColorPicker
 * Splitter
+* Organization Chart
 
 #Existing Components
 
