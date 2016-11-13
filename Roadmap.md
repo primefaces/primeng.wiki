@@ -35,6 +35,9 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 ### PickList
 * Reorder event callback
 
+### Slider
+* Scales
+
 ### Tree
 * DragDrop
 * Scrolling
