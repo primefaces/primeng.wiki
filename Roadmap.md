@@ -16,6 +16,7 @@
 * State saving featuring across views
 * Custom filter elements
 * Cell Selection
+* Row Editing
 
 ### Dialog
 * Minimize and Maximize
