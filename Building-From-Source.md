@@ -6,7 +6,7 @@ PrimeNG package.json configuration is in distribution mode by default, meaning t
 
 [Fork and Clone the Repository](https://help.github.com/articles/cloning-a-repository/)
 
-Your clone has a package.json at the root folder, remove the peerDependencies section and replace it with the following so that the npm can download the required dependencies to run the showcase.
+Your clone has a package.json at the root folder, add the following dependencies section so that the npm can download the required files to run the showcase.
 
 ```js
 "dependencies": {
