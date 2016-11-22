@@ -51,6 +51,5 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 * Resizable Columns
 
 # Premium Layouts
-* CLI integration documentation for Ultima
 * Port PrimeFaces Poseidon
 * Port PrimeFaces Omega
