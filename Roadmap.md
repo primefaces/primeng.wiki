@@ -1,6 +1,6 @@
 #New Components
-* Chips
-* Captcha
+* Chips (In progress)
+* Captcha (In progress)
 * Spreadsheet
 * ColorPicker
 * Splitter
@@ -52,4 +52,3 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 
 # Premium Layouts
 * Port PrimeFaces Poseidon
-* Port PrimeFaces Omega
