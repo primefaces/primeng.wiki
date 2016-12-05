@@ -1,5 +1,4 @@
 #New Components
-* Chips (In progress)
 * Captcha (In progress)
 * Spreadsheet
 * ColorPicker
@@ -42,7 +41,6 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 ### Tree
 * DragDrop
 * Scrolling
-* Checkbox selection
 
 ### TreeTable
 * Sorting
