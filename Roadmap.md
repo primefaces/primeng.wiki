@@ -13,7 +13,6 @@
 * More export options like pdf and excel
 * Row grouping
 * State saving featuring across views
-* Custom filter elements
 * Cell Selection
 * Row Editing
 
@@ -50,3 +49,6 @@ PrimeNG does not use bootstrap however we have a bootstrap theme and also need t
 
 # Premium Layouts
 * Port PrimeFaces Poseidon
+
+# Misc
+* RTL
