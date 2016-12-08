@@ -20,7 +20,7 @@
 ### Dialog
 * Minimize and Maximize
 
-### Bootstrap
+### Bootstrap (DONE for 1.1)
 PrimeNG does not use bootstrap however we have a bootstrap theme and also need to make sure components do not break when bootstrap css is included on page.
 * Check all components when bootstrap is included on page
 * Improve PrimeNG bootstrap theme
