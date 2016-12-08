@@ -1,5 +1,5 @@
 #New Components
-* Captcha (In progress)
+* Captcha
 * Spreadsheet
 * ColorPicker
 * Splitter
@@ -11,14 +11,14 @@
 * Resize+Scroll support
 * Accessibility Review
 * More export options like pdf and excel
-* Row grouping
 * State saving featuring across views
 * Cell Selection
 * Row Editing
+* Row Group (DONE for 1.1)
+* Customizable Filter elements (DONE for 1.1)
 
 ### Dialog
 * Minimize and Maximize
-* Auto width
 
 ### Bootstrap
 PrimeNG does not use bootstrap however we have a bootstrap theme and also need to make sure components do not break when bootstrap css is included on page.
