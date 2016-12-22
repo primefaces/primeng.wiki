@@ -14,6 +14,9 @@
 * State saving featuring across views
 * Cell Selection
 * Row Editing
+* Frozen Columns
+* Frozen Rows
+- Customizable cell editors
 
 ### Dialog
 * Minimize and Maximize
