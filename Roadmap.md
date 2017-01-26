@@ -4,19 +4,17 @@
 * ColorPicker
 * Splitter
 * Organization Chart
+* 
 
 #Existing Components
 
 ### DataTable
-* Resize+Scroll support
+* Live Scroll
 * Accessibility Review
 * More export options like pdf and excel
 * State saving featuring across views
 * Cell Selection
-* Row Editing
-* Frozen Columns
 * Frozen Rows
-- Customizable cell editors
 
 ### Dialog
 * Minimize and Maximize
