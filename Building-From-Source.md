@@ -10,7 +10,6 @@ Your clone has a package.json at the root folder, add the following dependencies
 
 ```js
 "dependencies": {
-  "dependencies": {
     "@angular/common": "~2.4.0",
     "@angular/compiler": "~2.4.0",
     "@angular/core": "~2.4.0",
@@ -24,7 +23,6 @@ Your clone has a package.json at the root folder, add the following dependencies
     "reflect-metadata": "^0.1.8",
     "rxjs": "5.0.1",
     "zone.js": "^0.7.4"
-  },
 },
 ```
 
