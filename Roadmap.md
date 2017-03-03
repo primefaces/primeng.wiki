@@ -1,5 +1,4 @@
 #New Components
-* Captcha
 * Spreadsheet
 * ColorPicker
 * Splitter
