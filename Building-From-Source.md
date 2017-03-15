@@ -9,21 +9,20 @@ PrimeNG package.json configuration is in distribution mode by default, meaning t
 Your clone has a package.json at the root folder, add the following dependencies section so that the npm can download the required files to run the showcase.
 
 ```js
-"dependencies": {
-    "@angular/common": "~2.4.0",
-    "@angular/compiler": "~2.4.0",
-    "@angular/core": "~2.4.0",
-    "@angular/forms": "~2.4.0",
-    "@angular/http": "~2.4.0",
-    "@angular/platform-browser": "~2.4.0",
-    "@angular/platform-browser-dynamic": "~2.4.0",
-    "@angular/router": "~3.4.0",
-    "angular-in-memory-web-api": "~0.2.2",
-    "core-js": "^2.4.1",
-    "reflect-metadata": "^0.1.8",
-    "rxjs": "5.0.1",
-    "zone.js": "^0.7.4"
-},
+  "dependencies": {
+      "@angular/common": "4.0.0-rc.3",
+      "@angular/compiler": "4.0.0-rc.3",
+      "@angular/core": "4.0.0-rc.3",
+      "@angular/forms": "4.0.0-rc.3",
+      "@angular/http": "4.0.0-rc.3",
+      "@angular/platform-browser": "4.0.0-rc.3",
+      "@angular/platform-browser-dynamic": "4.0.0-rc.3",
+      "@angular/router": "4.0.0-rc.3",
+      "@angular/animations": "4.0.0-rc.3",
+      "core-js": "^2.4.1",
+      "rxjs": "^5.2.0",
+      "zone.js": "^0.7.7"
+  },
 ```
 
 Then run the following commands in order;
