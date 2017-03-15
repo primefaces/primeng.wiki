@@ -3,12 +3,11 @@
 * ColorPicker
 * Splitter
 * Organization Chart
+* Directive to load content on scroll when it becomes visible instead of on load
 
 #Existing Components
 
 ### DataTable
-* Live Scroll
-* Accessibility Review
 * More export options like pdf and excel
 * State saving featuring across views
 * Cell Selection
@@ -30,7 +29,6 @@
 * Scales
 
 ### Tree
-* DragDrop
 * Scrolling
 
 ### TreeTable
@@ -39,8 +37,6 @@
 * Scrolling
 * Resizable Columns
 
-# Premium Layouts
-* Port PrimeFaces Poseidon
-
 # Misc
 * RTL
+* Accessibility
