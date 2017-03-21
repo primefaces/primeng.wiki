@@ -21,7 +21,7 @@ Your clone has a package.json at the root folder, add the following dependencies
       "@angular/animations": "4.0.0-rc.5",
       "core-js": "^2.4.1",
       "rxjs": "^5.2.0",
-      "zone.js": "^0.7.7"
+      "zone.js": "^0.8.4"
   },
 ```
 
