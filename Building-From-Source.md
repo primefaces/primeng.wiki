@@ -10,15 +10,15 @@ Your clone has a package.json at the root folder, add the following dependencies
 
 ```js
   "dependencies": {
-      "@angular/common": "4.0.0-rc.5",
-      "@angular/compiler": "4.0.0-rc.5",
-      "@angular/core": "4.0.0-rc.5",
-      "@angular/forms": "4.0.0-rc.5",
-      "@angular/http": "4.0.0-rc.5",
-      "@angular/platform-browser": "4.0.0-rc.5",
-      "@angular/platform-browser-dynamic": "4.0.0-rc.5",
-      "@angular/router": "4.0.0-rc.5",
-      "@angular/animations": "4.0.0-rc.5",
+      "@angular/common": "4.0.0-rc.6",
+      "@angular/compiler": "4.0.0-rc.6",
+      "@angular/core": "4.0.0-rc.6",
+      "@angular/forms": "4.0.0-rc.6",
+      "@angular/http": "4.0.0-rc.6",
+      "@angular/platform-browser": "4.0.0-rc.6",
+      "@angular/platform-browser-dynamic": "4.0.0-rc.6",
+      "@angular/router": "4.0.0-rc.6",
+      "@angular/animations": "4.0.0-rc.6",
       "core-js": "^2.4.1",
       "rxjs": "^5.2.0",
       "zone.js": "^0.8.4"
