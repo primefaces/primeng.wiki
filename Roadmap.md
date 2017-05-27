@@ -3,7 +3,7 @@
 * ColorPicker
 * Splitter
 * Organization Chart
-* Directive to load content on scroll when it becomes visible instead of on load
+* TimeLine
 
 #Existing Components
 
