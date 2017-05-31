@@ -3,7 +3,7 @@
 To begin with, thank you for your consideration to contribute to PrimeNG.
 
 PrimeNG package.json configuration is in distribution mode by default, meaning there are no dependencies defined to run the samples. To build PrimeNG from source and run the showcase locally, follow the instructions below;
-# Instructions on running:
+### Instructions on running:
 
 Based loosely on the (outdated) instrustions here: https://github.com/primefaces/primeng/wiki/Building-From-Source
 
