@@ -4,33 +4,57 @@ To begin with, thank you for your consideration to contribute to PrimeNG.
 
 PrimeNG package.json configuration is in distribution mode by default, meaning there are no dependencies defined to run the samples. To build PrimeNG from source and run the showcase locally, follow the instructions below;
 
-[Fork and Clone the Repository](https://help.github.com/articles/cloning-a-repository/)
+![alt text](http://www.primefaces.org/images/primeng.png "PrimeNG")
 
-Your clone has a package.json at the root folder, add the following dependencies section so that the npm can download the required files to run the showcase.
+# Instructions on running:
 
-```js
-  "dependencies": {
-      "@angular/common": "4.0.0",
-      "@angular/compiler": "4.0.0",
-      "@angular/core": "4.0.0",
-      "@angular/forms": "4.0.0",
-      "@angular/http": "4.0.0",
-      "@angular/platform-browser": "4.0.0",
-      "@angular/platform-browser-dynamic": "4.0.0",
-      "@angular/router": "4.0.0",
-      "@angular/animations": "4.0.0",
-      "core-js": "^2.4.1",
-      "rxjs": "^5.2.0",
-      "zone.js": "^0.8.4"
-  },
-```
+Based loosely on the (outdated) instrustions here: https://github.com/primefaces/primeng/wiki/Building-From-Source
 
-Then run the following commands in order;
+Pull the repo: 
+	
+	# Create a directory: 
+	cd ~/primeng-forks
 
-* `npm install` - Downloads the dependencies
-* `gulp build`  - Creates resource bundle for css
-* `npm start`   - Runs the development server
+	# Checkout the repo:
+	git clone git@github.com:primefaces/primeng.git
 
-Navigate to http://localhost:8080/
+Do these things once: 
+
+	npm install typings --global
+	npm install webpack-dev-server --global
+	npm install tsc --global
+
+Do these things to build & start the webapp:
+
+	cd ~/primeng-forks/primeng
+
+	# Manual Step: 	
+	# Now update the package.json to include dependancies!
+	# The package.json on this branch has been updated.  See that!
+
+
+	echo "npm cache clean"
+	npm cache clean
+
+	echo "npm prune"
+	npm prune
+
+	echo "npm install"
+	npm install
+
+	echo "typings install"
+	typings install
+
+	echo "npm start"
+	npm start
+
+Then you can access it here (with status): 
+
+	http://localhost:8080/webpack-dev-server/
+
+Or here:
+
+	http://localhost:8080/
+
 
 Now you'll be able to make changes to PrimeNG components and hopefully provide pull requests to contribute.
