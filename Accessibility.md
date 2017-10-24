@@ -27,7 +27,7 @@ Accessibility is enhanced with each release to ensure the users interfaces imple
 | DataList  | A | B |
 | DataScroller  | A | B |
 | DataTable  | A | B |
-| Dialog  | A  | B |
+| Dialog  | A  | A |
 | Dropdown  | A | B |
 | Editor  | A | B |
 | Fieldset  | A | C |
