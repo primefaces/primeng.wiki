@@ -35,43 +35,43 @@ Accessibility is enhanced with each release to ensure the users interfaces imple
 | Galleria  | A | C |
 | GMap  | A | A |
 | Growl  | A | B |
-| Inplace  |   |   |
-| InputMask  |   |   |
-| InputSwitch  |   |   |
-| InputText  |   |   |
-| InputTextarea  |   |   |
-| Lightbox  |   |   |
-| Listbox  |   |   |
-| MegaMenu  |   |   |
-| Menu  |   |   |
-| Menubar  |   |   |
-| BlockUI  |   |   |
-| Messages  |   |   |
-| Multiselect  |   |   |
-| OrderList  |   |   |
-| OrganizationChart  |   |   |
-| OverlayPanel  |   |   |
-| Paginator  |   |   |
-| Panel  |   |   |
-| PanelMenu  |   |   |
-| Password  |   |   |
-| PickList  |   |   |
-| ProgressBar  |   |   |
-| RadioButton  |   |   |
-| Rating  |   |   |
-| Schedule  |   |   |
-| SelectButton  |   |   |
-| SlideMenu  |   |   |
-| Slider  |   |   |
-| Spinner  |   |   |
-| SplitButton  |   |   |
-| Steps  |   |   |
-| TabMenu  |   |   |
-| Terminal  |   |   |
-| TieredMenu  |   |   |
-| ToggleButton  |   |   |
-| Toolbar  |   |   |
-| Tooltip  |   |   |
-| Tree  |   |   |
-| TreeTable  |   |   |
-| TriStateCheckbox  |   |   |
+| Inplace  | C  | C  |
+| InputMask  | A  | A  |
+| InputSwitch  | A  | A  |
+| InputText  | A  | A  |
+| InputTextarea  | A  | A  |
+| Lightbox  | B  | B  |
+| Listbox  | B  | B  |
+| MegaMenu  | A  | B  |
+| Menu  | A | B  |
+| Menubar  | A  | B  |
+| BlockUI  | C  | C  |
+| Messages  | A  | A  |
+| Multiselect  | B  | B  |
+| OrderList  | B  | B  |
+| OrganizationChart  | B  | B  |
+| OverlayPanel  | B  | B  |
+| Paginator  | A  | B  |
+| Panel  | A  | B  |
+| PanelMenu  | A  | B  |
+| Password  | A  | B  |
+| PickList  | A  | B  |
+| ProgressBar  | A  | B  |
+| RadioButton  | A  | A  |
+| Rating  | A  | B  |
+| Schedule  | B  | B  |
+| SelectButton  | A  | A  |
+| SlideMenu  | A  | B  |
+| Slider  | C  | B  |
+| Spinner  | A  | B  |
+| SplitButton  | B  | B  |
+| Steps  | A | A  |
+| TabMenu  | A  | A  |
+| Terminal  | A  | B  |
+| TieredMenu  | A  | B  |
+| ToggleButton  | A  | A  |
+| Toolbar  | A  | A  |
+| Tooltip  | A  | B  |
+| Tree  | B  | C  |
+| TreeTable  | B  | C  |
+| TriStateCheckbox  | A  | B  |
