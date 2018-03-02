@@ -1,17 +1,16 @@
-#New Components
+# New Components
 * Spreadsheet
-* ColorPicker
-* Splitter
-* Organization Chart
+* Native Schedule without FullCalendar
+* DataView
 * TimeLine
 
-#Existing Components
+# Existing Components
 
-### DataTable
+### TurboTable
 * More export options like pdf and excel
 * State saving featuring across views
 * Cell Selection
-* Frozen Rows
+* Row reordering with drag and drop
 
 ### Dialog
 * Minimize and Maximize
@@ -37,6 +36,7 @@
 * Scrolling
 * Resizable Columns
 
-# Misc
+# Constant Improvements
 * RTL
 * Accessibility
+* More effects for overlays
