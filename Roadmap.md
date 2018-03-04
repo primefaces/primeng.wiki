@@ -3,6 +3,7 @@
 * Native Schedule without FullCalendar
 * DataView
 * TimeLine
+* Flex based Grid CSS
 
 # Existing Components
 
