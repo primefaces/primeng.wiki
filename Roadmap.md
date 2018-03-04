@@ -4,6 +4,7 @@
 * DataView
 * TimeLine
 * Flex based Grid CSS
+* ConfirmTooltip
 
 # Existing Components
 
@@ -12,6 +13,7 @@
 * State saving featuring across views
 * Cell Selection
 * Row reordering with drag and drop
+* Option to select rows with metaKey
 
 ### Dialog
 * Minimize and Maximize
