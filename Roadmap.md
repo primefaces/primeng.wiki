@@ -14,6 +14,7 @@
 * Cell Selection
 * Row reordering with drag and drop
 * Option to select rows with metaKey
+* Row editing
 
 ### Dialog
 * Minimize and Maximize
