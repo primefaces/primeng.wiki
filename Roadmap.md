@@ -1,3 +1,6 @@
+# Theming
+New PrimeNG Designer SASS infrastructure with 400+ variables to create a theme easily 
+
 # New Components
 * Spreadsheet
 * Native Schedule without FullCalendar
