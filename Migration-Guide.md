@@ -4,6 +4,7 @@ Major changes include the new TreeTable and PrimeIcons to replace font-awesome.
 
 * TreeTable is reimplemented from scratch and it is not backward compatible. Refer to the [TreeTable](https://www.primefaces.org/primeng/#/treetable) on getting started with the new API. If you have worked with p-table before, it is almost identical.
 * _utc_ property functionality is removed from Calendar component, instead to work with utc or other timezones, use onValueChange property to convert the provided date to your preferred timezone.
+* autoAlign property of Dialog is removed, visit the dynamic content section at dialog documentation for details.
 
 ### PrimeIcons
 PrimeNG components now internally use PrimeIcons library, the official icons suite from PrimeTek. Previous releases depend on font-awesome, with 6.0 there is no such dependency. Visit [PrimeIcons](http://www.primefaces.org/primeng/#/icons) documentation for more information.
