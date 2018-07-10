@@ -1,8 +1,8 @@
-### 6.0.1
+## 6.0.1
 
 * Schedule is updated to FullCalendar 4.0.0 as a result jQuery is no longer required for p-schedule.
 
-### 6.0
+## 6.0
 
 Major changes include the new TreeTable and PrimeIcons to replace font-awesome.
 
