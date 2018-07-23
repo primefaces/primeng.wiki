@@ -6,6 +6,9 @@
 
 # Existing Components
 
+# Overlays
+* Improved Animations
+
 ### TurboTable
 * More export options like pdf and excel
 * State saving featuring across views
@@ -33,4 +36,3 @@
 # Constant Improvements
 * RTL
 * Accessibility
-* More effects for overlays
