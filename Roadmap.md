@@ -2,12 +2,9 @@
 * TimeLine
 * Flex based Grid CSS
 * ConfirmTooltip
-* New InputSwitch
+* DialogService
 
 # Existing Components
-
-# Overlays
-* Improved Animations
 
 ### TurboTable
 * More export options like pdf and excel
@@ -26,9 +23,6 @@
 
 ### PickList
 * Reorder event callback
-
-### Slider
-* Scales
 
 ### TreeTable
 * Filtering
