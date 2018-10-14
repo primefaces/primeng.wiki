@@ -1,8 +1,7 @@
 # New Components
 * TimeLine
-* Flex based Grid CSS
 * ConfirmTooltip
-* DialogService
+* DialogService to create Dialogs dynamically
 
 # Existing Components
 
@@ -11,12 +10,13 @@
 * State saving featuring across views
 * Cell Selection
 * Row editing
+* Keyboard support for row navigation and selection
+
+### OverlayPanel
+* Arrow
 
 ### Dialog
 * Minimize
-
-### Dropdown
-* Keyboard based search to highlight an item based on intervals between typing.
 
 ### OrderList
 * Reorder event callback
