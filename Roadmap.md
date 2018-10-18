@@ -12,6 +12,14 @@
 * Row editing
 * Keyboard support for row navigation and selection
 
+### DataScroller
+* VirtualScrolling
+
+### Menus
+* Reimplement behaviors to be same as PrimeReact version.
+* Responsive MenuBar
+* Responsive MegaMenu
+
 ### OverlayPanel
 * Arrow
 
