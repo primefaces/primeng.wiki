@@ -2,6 +2,7 @@
 * TimeLine
 * ConfirmTooltip
 * DialogService to create Dialogs dynamically
+* New Carousel
 
 # Existing Components
 
