@@ -1,3 +1,15 @@
+## 9.0.0
+
+* Drop-in replacement.
+
+## 8.0.0
+
+* Drop-in replacement.
+
+## 7.0.0
+
+* Drop-in replacement.
+
 ## 6.0.1
 
 * Schedule is updated to FullCalendar 4.0.0 as a result jQuery is no longer required for p-schedule.
