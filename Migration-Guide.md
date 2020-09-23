@@ -1,3 +1,19 @@
+## 10.0.0
+
+* [\#9105](https://github.com/primefaces/primeng/issues/9105) Modal option removed from toast.
+* [\#8611](https://github.com/primefaces/primeng/issues/8611) Responsive option deprecated from Table.
+* [\#8775](https://github.com/primefaces/primeng/issues/8775) ng-content deprecated in favor of ng-template.
+* [\#9094](https://github.com/primefaces/primeng/issues/9094) Migrate to PrimeOne Design Architecture.
+* [\#7096](https://github.com/primefaces/primeng/issues/7096) primeng/primeng imports removed.
+* label of RadioButton and Checkbox is deprecated, provide your own label instead.
+* responsive property of PickList is deprecated, the component is always responsive.
+* Grid CSS is removed in favor of PrimeFlex.
+* MultiSelect defaultLabel is deprecated in favor of placeholder
+* Slide Menu is deprecated
+* Lightbox is deprecated in favor of Galleria
+* Spinner is deprecated in favor of InputNumber
+* p-header and p-footer are deprecated in favor or ng-template pTemplate="header or footer."
+
 ## 9.0.0
 
 * Drop-in replacement.
