@@ -5,8 +5,8 @@
 * [\#8775](https://github.com/primefaces/primeng/issues/8775) ng-content deprecated in favor of ng-template.
 * [\#9094](https://github.com/primefaces/primeng/issues/9094) Migrate to PrimeOne Design Architecture.
 * [\#7096](https://github.com/primefaces/primeng/issues/7096) primeng/primeng imports removed.
-* label of RadioButton and Checkbox is deprecated, provide your own label instead.
-* responsive property of PickList is deprecated, the component is always responsive.
+* Label of RadioButton and Checkbox is deprecated, provide your own label instead.
+* Responsive property of PickList is deprecated, the component is always responsive.
 * Grid CSS is removed in favor of PrimeFlex.
 * MultiSelect defaultLabel is deprecated in favor of placeholder
 * Slide Menu is deprecated
