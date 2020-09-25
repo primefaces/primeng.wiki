@@ -1,4 +1,4 @@
-Update of a template brings the following changes;
+Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 
 * New PrimeNG component theme
 * New component demos
@@ -7,8 +7,6 @@ Update of a template brings the following changes;
 * Templates pages
 * CSS Widgets page
 * Configurator
-
-# PrimeNG 10 and Angular 10
 
 ## 30 Sep 2020
 * Ultima
