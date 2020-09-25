@@ -1,3 +1,15 @@
+Update of a template brings the following changes;
+
+* New PrimeNG component theme
+* New component demos
+* PrimeFlex samples
+* PrimeIcons 4.0
+* Templates pages
+* CSS Widgets page
+* Configurator
+
+# PrimeNG 10 and Angular 10
+
 ## Last week of September
 * Ultima
 * Serenity
