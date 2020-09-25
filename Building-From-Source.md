@@ -13,11 +13,6 @@ git clone git@github.com:primefaces/primeng.git
 npm install
 ```
 
-### Build CSS
-```
-sass --update src/assets/components
-```
-
 ### Run
 ```
 ng serve
