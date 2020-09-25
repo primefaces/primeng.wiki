@@ -10,7 +10,7 @@ Update of a template brings the following changes;
 
 # PrimeNG 10 and Angular 10
 
-## Last week of September
+## 30 Sep 2020
 * Ultima
 * Serenity
 * Sapphire
@@ -18,25 +18,25 @@ Update of a template brings the following changes;
 * Avalon
 * Mirage
 
-## First week of October
+## 07 Oct 2020
 * Apollo
 * Babylon
 * Roma
 * Prestige
 
-## Second week of October
+## 14 Oct 2020
 * Omega
 * Olympia
 * Manhattan
 * California
 
-## Third week of October
+## 21 Oct 2020
 * Ecuador
 * Harmony
 * Verona
 * Paradise
 
-## Last week of October
+## 28 Oct 2020
 * Morpheus
 * Atlantis
 * Poseidon
