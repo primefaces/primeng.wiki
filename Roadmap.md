@@ -1,6 +1,8 @@
 **Dynamic Column Filtering** 
 
-Dynamic filter match modes for columns where a popup will be displayed when a filter icon icon is clicked. Here is a mockup design. ![](https://www.primefaces.org/wp-content/uploads/2020/03/primeng-table-filter.png) 
+Dynamic filter match modes for columns where a popup will be displayed when a filter icon icon is clicked. Here is a mockup design. 
+
+![](https://www.primefaces.org/wp-content/uploads/2020/03/primeng-table-filter.png) 
 
 **Premium Templates** 
 
