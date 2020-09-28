@@ -1,13 +1,19 @@
 ## 10.0.0
 
-* [\#9105](https://github.com/primefaces/primeng/issues/9105) Modal option removed from toast.
-* [\#8611](https://github.com/primefaces/primeng/issues/8611) Responsive option deprecated from Table.
-* [\#8775](https://github.com/primefaces/primeng/issues/8775) ng-content deprecated in favor of ng-template.
-* [\#9094](https://github.com/primefaces/primeng/issues/9094) Migrate to PrimeOne Design Architecture.
-* [\#7096](https://github.com/primefaces/primeng/issues/7096) primeng/primeng imports removed.
+PrimeNG 10 is the most important version in the history of the project. A new design system called PrimeOne is integrated, ChangeDetection strategy is changed to OnPush, PrimeIcons have been redesigned for 4.0, PrimeFlex CSS utilities have been updated with new helpers and more. As a result, although prior versions were a drop-in replacement, PrimeNG team has decided to include all major changes to V10 so that future  versions can offer seamless updating experience.
+
+### Breaking Changes
+
+* Migration to PrimeOne Design renames style classes, please see the [PrimeOne Migration]
+ (https://github.com/primefaces/primeng/wiki/PrimeOne-Migration) page for details.
+* PrimeIcons 4.0 should be used with PrimeNG 10 themes, older versions of PrimeIcons are not supported as they are redesigned with new canvas sizes.
+* Modal option removed from toast.
+* primeng/primeng were deprecated in v5 and removed in v10.
+* Grid CSS was deprecated in 2018 and removed in v10 in favor of PrimeFlex.
+
+### Deprecations
+* Responsive options deprecated from components like Table in favor of custom implementations.
 * Label of RadioButton and Checkbox is deprecated, provide your own label instead.
-* Responsive property of PickList is deprecated, the component is always responsive.
-* Grid CSS is removed in favor of PrimeFlex.
 * MultiSelect defaultLabel is deprecated in favor of placeholder
 * Slide Menu is deprecated
 * Lightbox is deprecated in favor of Galleria
