@@ -25,3 +25,8 @@ Various shared classes have been renamed and some are removed.
 * ui-overflow-hidden to p-overflow-hidden
 * ui-link to p-link
 * ui-unselectable-text to p-unselectable-text
+
+## Component Classes
+
+* Classes of all the components have been migrated to the p-* prefix, for example **ui-dialog** is replaced with **p-dialog**.
+* p-table uses **p-datatable-** prefix instead of **p-table***
