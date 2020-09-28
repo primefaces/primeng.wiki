@@ -29,4 +29,4 @@ Various shared classes have been renamed and some are removed.
 ## Component Classes
 
 * Classes of all the components have been migrated to the p-* prefix, for example **ui-dialog** is replaced with **p-dialog**.
-* p-table uses **p-datatable-** prefix instead of **p-table***
+* p-table uses **p-datatable-** prefix instead of **p-table-** to be able to align it with PrimeReact and PrimeVue.
