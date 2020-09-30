@@ -4,8 +4,7 @@ PrimeNG 10 is the most important version in the history of the project. A new de
 
 ### Breaking Changes
 
-* Migration to PrimeOne Design renames style classes, please see the [PrimeOne Migration]
- (https://github.com/primefaces/primeng/wiki/PrimeOne-Migration) page for details.
+* Migration to PrimeOne Design renames style classes, please see the [PrimeOne Migration(https://github.com/primefaces/primeng/wiki/PrimeOne-Migration) page for details.
 * PrimeIcons 4.0 should be used with PrimeNG 10 themes, older versions of PrimeIcons are not supported as they are redesigned with new canvas sizes.
 * Modal option removed from toast.
 * primeng/primeng were deprecated in v5 and removed in v10.
