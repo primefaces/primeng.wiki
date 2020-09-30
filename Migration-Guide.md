@@ -1,6 +1,6 @@
 ## 10.0.0
 
-[!(http://img.youtube.com/vi/W8lVy60wEOY/0.jpg)](http://www.youtube.com/watch?v= W8lVy60wEOY "PrimeNG 10 Migration Guide")
+[!["PrimeNG 10 Migration Guide"](https://img.youtube.com/vi/W8lVy60wEOY/0.jpg)](https://youtu.be/W8lVy60wEOY "PrimeNG 10 Migration Guide")
 
 PrimeNG 10 is the most important version in the history of the project. A new design system called PrimeOne is integrated, ChangeDetection strategy is changed to OnPush, PrimeIcons have been redesigned for 4.0, PrimeFlex CSS utilities have been updated with new helpers and more. As a result, although prior versions were a drop-in replacement, PrimeNG team has decided to include all major changes to V10 so that future  versions can offer seamless updating experience.
 
