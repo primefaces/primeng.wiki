@@ -11,6 +11,7 @@ PrimeNG 10 is the most important version in the history of the project. A new de
 * Modal option removed from toast.
 * primeng/primeng were deprecated in v5 and removed in v10.
 * Grid CSS was deprecated in 2018 and removed in v10 in favor of PrimeFlex.
+* Nova themes have been renamed, **nova-light** to **nova**, **nova-dark** to **nova-alt** and **nova-colored** to **nova-accent**.
 
 ### Deprecations
 * Responsive options deprecated from components like Table in favor of custom implementations.
