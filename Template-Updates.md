@@ -8,7 +8,7 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * CSS Widgets page
 * Configurator
 
-## 30 Sep 2020
+## 28 Sep - 2 Oct 2020
 * Ultima
 * Serenity
 * Sapphire
@@ -16,25 +16,25 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * Avalon
 * Mirage
 
-## 07 Oct 2020
+## 05 Oct - 09 Oct 2020
 * Apollo
 * Babylon
 * Roma
 * Prestige
 
-## 14 Oct 2020
+## 12 Oct - 16 Oct 2020
 * Omega
 * Olympia
 * Manhattan
 * California
 
-## 21 Oct 2020
+## 19 Oct - 23 Oct 2020
 * Ecuador
 * Harmony
 * Verona
 * Paradise
 
-## 28 Oct 2020
+## 26 Oct - 30 Oct 2020
 * Morpheus
 * Atlantis
 * Poseidon
