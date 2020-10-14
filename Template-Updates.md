@@ -9,24 +9,24 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * Configurator
 
 ## 28 Sep - 2 Oct 2020
-* Ultima
-* Serenity
-* Sapphire
-* Barcelona
-* Avalon
-* Mirage
+* Ultima (DONE)
+* Serenity (DONE)
+* Sapphire (DONE)
+* Barcelona (DONE)
+* Avalon (DONE)
+* Mirage (DONE)
 
 ## 05 Oct - 09 Oct 2020
-* Apollo
-* Babylon
-* Roma
-* Prestige
+* Apollo (DONE)
+* Babylon (DONE)
+* Roma (DONE)
+* Prestige (DONE)
 
 ## 12 Oct - 16 Oct 2020
-* Omega
-* Olympia
-* Manhattan
-* California
+* Omega (DONE)
+* Olympia (IN PROGRESS)
+* Manhattan (IN PROGRESS)
+* California (IN PROGRESS)
 
 ## 19 Oct - 23 Oct 2020
 * Ecuador
