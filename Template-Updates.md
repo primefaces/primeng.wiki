@@ -32,9 +32,9 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * Ecuador
 * Harmony
 * Verona
-* Paradise
 
 ## 26 Oct - 30 Oct 2020
+* Paradise
 * Morpheus
 * Atlantis
 * Poseidon
