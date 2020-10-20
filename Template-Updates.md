@@ -26,9 +26,9 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * Omega (DONE)
 * Olympia (DONE)
 * Manhattan (DONE)
-* California (IN PROGRESS)
 
 ## 19 Oct - 23 Oct 2020
+* California (IN PROGRESS)
 * Ecuador
 * Harmony
 * Verona
