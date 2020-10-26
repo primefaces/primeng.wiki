@@ -31,10 +31,10 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * California (DONE)
 * Ecuador (DONE)
 * Harmony (IN PROGRESS)
-* Verona (IN PROGRESS)
+* Verona (DONE)
 
 ## 26 Oct - 30 Oct 2020
-* Paradise
+* Paradise (IN PROGRESS)
 * Morpheus
 * Atlantis
 * Poseidon
