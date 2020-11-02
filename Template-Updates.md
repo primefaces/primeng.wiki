@@ -34,7 +34,7 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * Verona (DONE)
 
 ## 26 Oct - 30 Oct 2020
-* Paradise (IN PROGRESS)
-* Morpheus
+* Paradise (DONE)
+* Morpheus (IN PROGRESS)
 * Atlantis
 * Poseidon
