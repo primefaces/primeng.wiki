@@ -37,4 +37,4 @@ Update of a template to PrimeNG 10 and Angular 10 brings the following changes;
 * Paradise (DONE)
 * Morpheus (DONE)
 * Atlantis (DONE)
-* Poseidon (IN PROGRESS)
+* Poseidon (DONE)
