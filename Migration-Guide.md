@@ -1,3 +1,39 @@
+## 11.0.0
+
+### Breaking Changes
+
+* PrimeIcons should be upgraded to 4.1.0 as components like table utilize new icons in the library.
+* VirtualScroller implementation of Table is reimplemented and `clearCache` function is removed as caching is left to the page author instead.
+* locale property functionality of Calendar is removed in favor of the new global i18n API.
+* `filterMode` of Listbox is renamed to filterMatchMode for consistency.
+* Pass the option as a template variable in Select Components without wrapping to SelectItem.
+
+Before
+```xml
+<p-dropdown [options]="options" [(ngModel)]="modelValue">
+    <ng-template let-option pTemplate="item">
+          {{option.value.propName}}
+    </ng-template>
+</p-dropdown>
+```
+
+After
+```xml
+<p-dropdown [options]="options" [(ngModel)]="modelValue">
+    <ng-template let-option pTemplate="item">
+          {{option.propName}}
+    </ng-template>
+</p-dropdown>
+```
+
+### PrimeIcons 4.1.0
+
+* PrimeIcons should be upgraded to 4.1.0 as components like table utilize new icons in the library.
+
+### Notes
+
+* yes-no button order in confirm dialog is changed to align it with other Prime UI libraries, it is possible to reverse it with css e.g. flex order.
+
 ## 10.0.0
 
 [!["PrimeNG 10 Migration Guide"](https://img.youtube.com/vi/W8lVy60wEOY/0.jpg)](https://youtu.be/W8lVy60wEOY "PrimeNG 10 Migration Guide")
