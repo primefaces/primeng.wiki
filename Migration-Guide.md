@@ -26,13 +26,10 @@ After
 </p-dropdown>
 ```
 
-### PrimeIcons 4.1.0
-
-* PrimeIcons should be upgraded to 4.1.0 as components like table utilize new icons in the library.
-
 ### Notes
 
 * yes-no button order in confirm dialog is changed to align it with other Prime UI libraries, it is possible to reverse it with css e.g. flex order.
+* PrimeIcons should be upgraded to 4.1.0 as components like table utilize new icons in the library.
 
 ## 10.0.0
 
