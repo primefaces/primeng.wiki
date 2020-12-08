@@ -6,6 +6,7 @@
 * VirtualScroller implementation of Table is reimplemented and `clearCache` function is removed as caching is left to the page author instead.
 * locale property functionality of Calendar is removed in favor of the new global i18n API.
 * `filterMode` of Listbox is renamed to filterMatchMode for consistency.
+* The tacky FilterUtils is replaced with FilterService API
 * Pass the option as a template variable in Select Components without wrapping to SelectItem.
 
 Before
