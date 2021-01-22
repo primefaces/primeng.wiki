@@ -4,11 +4,11 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 * New component demos
 
 ## 18 Jan - 22 Jan 2021
-* Diamond (IN PROGRESS)
-* Ultima (IN PROGRESS)
-* Serenity
-* Avalon
-* Mirage
+* Diamond (DONE)
+* Ultima (DONE)
+* Serenity (DONE)
+* Avalon (DONE)
+* Mirage (DONE)
 
 ## 25 Jan - 29 Jan 2021
 * Sapphire
