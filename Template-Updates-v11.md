@@ -11,9 +11,9 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 * Mirage (DONE)
 
 ## 25 Jan - 29 Jan 2021
-* Sapphire
-* Barcelona
-* Apollo
+* Sapphire (IN PROGRESS)
+* Barcelona (IN PROGRESS)
+* Apollo (IN PROGRESS)
 
 ## 01 Feb - 05 Feb 2021
 * Babylon
