@@ -16,14 +16,14 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 * Apollo (DONE)
 
 ## 01 Feb - 05 Feb 2021
-* Babylon (IN PROGRESS)
-* Roma (IN PROGRESS)
-* Prestige (IN PROGRESS)
+* Babylon (DONE)
+* Roma (DONE)
+* Prestige (DONE)
 
 ## 08 Feb - 12 Feb 2021
-* Omega
-* Olympia
-* Freya
+* Omega (IN PROGRESS)
+* Olympia (IN PROGRESS)
+* Freya (IN PROGRESS)
 
 ## 15 Feb - 19 Feb 2021
 * Manhattan
