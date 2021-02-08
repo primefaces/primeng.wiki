@@ -21,14 +21,14 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 * Prestige (DONE)
 
 ## 08 Feb - 12 Feb 2021
-* Omega (IN PROGRESS)
-* Olympia (IN PROGRESS)
+* Omega (DONE)
+* Olympia (DONE)
 * Freya (DONE)
 
 ## 15 Feb - 19 Feb 2021
-* Manhattan
-* California
-* Ecuador
+* Manhattan (IN PROGRESS)
+* California (IN PROGRESS)
+* Ecuador (IN PROGRESS)
 
 ## 22 Feb - 26 Feb 2021
 * Paradise
