@@ -23,7 +23,7 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 ## 08 Feb - 12 Feb 2021
 * Omega (IN PROGRESS)
 * Olympia (IN PROGRESS)
-* Freya (IN PROGRESS)
+* Freya (DONE)
 
 ## 15 Feb - 19 Feb 2021
 * Manhattan
