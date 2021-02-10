@@ -28,12 +28,12 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 ## 15 Feb - 19 Feb 2021
 * Manhattan (DONE)
 * California (DONE)
-* Ecuador (IN PROGRESS)
+* Ecuador (DONE)
 
 ## 22 Feb - 26 Feb 2021
-* Paradise
-* Atlantis
-* Poseidon
+* Paradise (IN PROGRESS)
+* Atlantis (IN PROGRESS)
+* Poseidon (IN PROGRESS)
 
 ## 01 Mar - 05 Mar 2021
 * Harmony
