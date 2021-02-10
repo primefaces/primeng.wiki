@@ -27,7 +27,7 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 
 ## 15 Feb - 19 Feb 2021
 * Manhattan (DONE)
-* California (IN PROGRESS)
+* California (DONE)
 * Ecuador (IN PROGRESS)
 
 ## 22 Feb - 26 Feb 2021
