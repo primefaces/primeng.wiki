@@ -24,8 +24,6 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 * Omega (DONE)
 * Olympia (DONE)
 * Freya (DONE)
-
-## 15 Feb - 19 Feb 2021
 * Manhattan (DONE)
 * California (DONE)
 * Ecuador (DONE)
