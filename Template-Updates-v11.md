@@ -26,7 +26,7 @@ Update of a template to PrimeNG 11 and Angular 11 brings the following changes;
 * Freya (DONE)
 
 ## 15 Feb - 19 Feb 2021
-* Manhattan (IN PROGRESS)
+* Manhattan (DONE)
 * California (IN PROGRESS)
 * Ecuador (IN PROGRESS)
 
