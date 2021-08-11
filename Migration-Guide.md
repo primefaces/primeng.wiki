@@ -1,3 +1,22 @@
+## 12.1.0
+
+PrimeNG 12.1.0 introduces new DataTable scrolling implementation that eliminates the use of multiple tables by using css sticky. New implementation greatly simplifies the codebase by removing significant amount of code related to scrolling and also provides new features like freezing columns on the right and sticky row groups. As a result, breaking changes are mostly related to table scrolling.
+
+### Breaking Changes
+
+* Horizontal scrolling does not require giving a fixed width to the table.
+* colgroup templates are removed.
+* [RowGroup](https://primefaces.org/primeng/showcase/#/table/rowgroup) functionality is now built-in.
+* Frozen columns are defined with **pFrozenColumn** directive instead of the **frozenCols** property.
+* scrollDirection property is required to define scrolling other than vertical. Accepted values are horizontal, vertical and both.
+* **frozenrows** template is renamed to **frozenbody** for consistency.
+* Chart.js is updated to 3.3.2
+* [FullCalendar](https://primefaces.org/primeng/showcase/#/fullcalendar) component is deprecated as FullCalendar has its own official Angular component. Instead PrimeNG will continue providing a compatible theme for this library.
+
+## 12.0.0
+
+There are no breaking changes in v12.0.0.
+
 ## 11.0.0
 
 ### Breaking Changes
