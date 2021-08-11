@@ -10,6 +10,7 @@ PrimeNG 12.1.0 introduces new DataTable scrolling implementation that eliminates
 * Frozen columns are defined with **pFrozenColumn** directive instead of the **frozenCols** property.
 * scrollDirection property is required to define scrolling other than vertical. Accepted values are horizontal, vertical and both.
 * **frozenrows** template is renamed to **frozenbody** for consistency.
+* Column of a scrollable table are flex based so there are a couple of rules to consider when adjusting the widths of columns, refer to the "Column Widths of a Scrollable Table" section at [table documentation](https://primefaces.org/primeng/showcase/#/table/).
 * Chart.js is updated to 3.3.2
 * [FullCalendar](https://primefaces.org/primeng/showcase/#/fullcalendar) component is deprecated as FullCalendar has its own official Angular component. Instead PrimeNG will continue providing a compatible theme for this library.
 
