@@ -3,7 +3,7 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Styles of new PrimeNG components
 
 ## 30 August - 3 September 2021
-* Freya (IN PROGRESS)
+* Freya (DONE)
 * Diamond (IN PROGRESS)
 * Ultima (IN PROGRESS)
 * Atlantis (IN PROGRESS)
