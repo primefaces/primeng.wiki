@@ -6,10 +6,10 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Freya (DONE)
 * Diamond (DONE)
 * Ultima (DONE)
-* Atlantis (IN PROGRESS)
+* Atlantis (DONE)
 
 ## 6 September - 10 September 2021
-* Avalon
+* Avalon (IN PROGRESS)
 * Mirage
 * Sapphire
 * Serenity
