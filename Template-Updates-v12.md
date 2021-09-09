@@ -10,7 +10,7 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 
 ## 6 September - 10 September 2021
 * Avalon (DONE)
-* Mirage (IN PROGRESS)
+* Mirage (DONE)
 * Sapphire (IN PROGRESS)
 * Serenity (IN PROGRESS)
 * Apollo 
