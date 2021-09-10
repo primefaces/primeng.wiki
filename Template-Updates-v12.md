@@ -13,12 +13,12 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Mirage (DONE)
 * Sapphire (DONE)
 * Serenity (DONE)
-* Apollo (IN PROGRESS)
+* Apollo (DONE)
 * Babylon (IN PROGRESS)
 
 ## 13 September - 17 September 2021
-* Barcelona 
-* California 
+* Barcelona (IN PROGRESS)
+* California (IN PROGRESS)
 * Ecuador 
 * Harmony 
 * Manhattan 
