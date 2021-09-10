@@ -14,7 +14,7 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Sapphire (DONE)
 * Serenity (DONE)
 * Apollo (DONE)
-* Babylon (IN PROGRESS)
+* Babylon (DONE)
 
 ## 13 September - 17 September 2021
 * Barcelona (IN PROGRESS)
