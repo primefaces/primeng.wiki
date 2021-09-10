@@ -12,7 +12,7 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Avalon (DONE)
 * Mirage (DONE)
 * Sapphire (DONE)
-* Serenity (IN PROGRESS)
+* Serenity (DONE)
 * Apollo (IN PROGRESS)
 * Babylon (IN PROGRESS)
 
