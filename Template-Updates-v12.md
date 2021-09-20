@@ -19,7 +19,7 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 ## 13 September - 17 September 2021
 * Barcelona (DONE)
 * California (DONE)
-* Ecuador  (IN PROGRESS)
+* Ecuador (DONE)
 * Harmony  (IN PROGRESS)
 * Manhattan  (IN PROGRESS)
 * Morpheus  (IN PROGRESS)
