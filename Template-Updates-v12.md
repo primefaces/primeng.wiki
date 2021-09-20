@@ -22,13 +22,13 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Ecuador (DONE)
 * Harmony (DONE)
 * Manhattan (DONE)
-* Morpheus  (IN PROGRESS)
+* Morpheus (DONE)
 
 ## 20 September - 24 September 2021
-* Olympia 
-* Omega 
-* Paradise 
-* Poseidon 
-* Prestige 
-* Roma 
-* Verona 
+* Olympia (IN PROGRESS)
+* Omega (IN PROGRESS)
+* Paradise (IN PROGRESS)
+* Poseidon (IN PROGRESS)
+* Prestige (IN PROGRESS)
+* Roma (IN PROGRESS)
+* Verona (IN PROGRESS)
