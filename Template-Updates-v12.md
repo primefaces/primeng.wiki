@@ -25,7 +25,7 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Morpheus (DONE)
 
 ## 20 September - 24 September 2021
-* Olympia (IN PROGRESS)
+* Olympia (DONE)
 * Omega (IN PROGRESS)
 * Paradise (IN PROGRESS)
 * Poseidon (IN PROGRESS)
