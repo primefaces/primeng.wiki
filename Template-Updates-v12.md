@@ -29,6 +29,6 @@ Update of a template to PrimeNG 12 and Angular 12 brings the following changes;
 * Omega (DONE)
 * Paradise (DONE)
 * Poseidon (DONE)
-* Prestige (IN PROGRESS)
+* Prestige (DONE)
 * Roma (IN PROGRESS)
 * Verona (IN PROGRESS)
