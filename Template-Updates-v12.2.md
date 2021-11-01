@@ -4,7 +4,7 @@ Update of a template to PrimeNG 12.2 changes;
 
 ## 1 November - 5 November 2021
 * Diamond (DONE)
-* Freya (IN PROGRESS)
+* Freya (DONE)
 * Ultima (IN PROGRESS)
 * Atlantis (IN PROGRESS)
 * Avalon (IN PROGRESS)
