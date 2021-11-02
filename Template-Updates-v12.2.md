@@ -9,7 +9,7 @@ Update of a template to PrimeNG 12.2 changes;
 * Atlantis (DONE)
 * Avalon (DONE)
 * Mirage (DONE)
-* Sapphire (IN PROGRESS)
+* Sapphire (DONE)
 * Serenity (IN PROGRESS)
 
 ## 8 November - 12 November 2021
