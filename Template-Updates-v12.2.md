@@ -7,7 +7,7 @@ Update of a template to PrimeNG 12.2 changes;
 * Freya (DONE)
 * Ultima (DONE)
 * Atlantis (DONE)
-* Avalon (IN PROGRESS)
+* Avalon (DONE)
 * Mirage (IN PROGRESS)
 * Sapphire (IN PROGRESS)
 * Serenity (IN PROGRESS)
