@@ -10,19 +10,17 @@ Update of a template to PrimeNG 12.2 changes;
 * Avalon (DONE)
 * Mirage (DONE)
 * Sapphire (DONE)
-* Serenity (IN PROGRESS)
+* Serenity (DONE)
+* Apollo (IN PROGRESS)
+* Babylon (IN PROGRESS)
+* Barcelona (IN PROGRESS)
+* California (IN PROGRESS)
+* Ecuador (IN PROGRESS)
+* Harmony (IN PROGRESS)
+* Manhattan (IN PROGRESS)
+* Morpheus (IN PROGRESS)
 
 ## 8 November - 12 November 2021
-* Apollo
-* Babylon
-* Barcelona
-* California
-* Ecuador
-* Harmony
-* Manhattan
-* Morpheus
-
-## 15 November - 19 November 2021
 * Olympia
 * Omega
 * Paradise
