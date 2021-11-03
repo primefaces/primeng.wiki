@@ -25,4 +25,4 @@ Update of a template to PrimeNG 12.2 changes;
 * Poseidon (DONE)
 * Prestige (DONE)
 * Roma (DONE)
-* Verona (IN PROGRESS)
+* Verona (DONE)
