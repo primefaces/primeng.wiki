@@ -16,7 +16,7 @@ Update of a template to PrimeNG 12.2 changes;
 * Barcelona (DONE)
 * California (DONE)
 * Ecuador (DONE)
-* Harmony (IN PROGRESS)
+* Harmony (DONE)
 * Manhattan (IN PROGRESS)
 * Morpheus (IN PROGRESS)
 
