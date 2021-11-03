@@ -17,7 +17,7 @@ Update of a template to PrimeNG 12.2 changes;
 * California (DONE)
 * Ecuador (DONE)
 * Harmony (DONE)
-* Manhattan (IN PROGRESS)
+* Manhattan (DONE)
 * Morpheus (IN PROGRESS)
 
 ## 8 November - 12 November 2021
