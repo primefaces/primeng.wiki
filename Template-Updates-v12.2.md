@@ -13,7 +13,7 @@ Update of a template to PrimeNG 12.2 changes;
 * Serenity (DONE)
 * Apollo (DONE)
 * Babylon (DONE)
-* Barcelona (IN PROGRESS)
+* Barcelona (DONE)
 * California (IN PROGRESS)
 * Ecuador (IN PROGRESS)
 * Harmony (IN PROGRESS)
