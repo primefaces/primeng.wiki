@@ -23,6 +23,6 @@ Update of a template to PrimeNG 12.2 changes;
 * Omega (DONE)
 * Paradise (DONE)
 * Poseidon (DONE)
-* Prestige (IN PROGRESS)
+* Prestige (DONE)
 * Roma (IN PROGRESS)
 * Verona (IN PROGRESS)
