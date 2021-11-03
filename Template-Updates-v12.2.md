@@ -20,7 +20,7 @@ Update of a template to PrimeNG 12.2 changes;
 * Manhattan (DONE)
 * Morpheus (DONE)
 * Olympia (DONE)
-* Omega (IN PROGRESS)
+* Omega (DONE)
 * Paradise (IN PROGRESS)
 * Poseidon (IN PROGRESS)
 * Prestige (IN PROGRESS)
