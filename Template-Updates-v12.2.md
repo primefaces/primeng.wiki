@@ -18,13 +18,11 @@ Update of a template to PrimeNG 12.2 changes;
 * Ecuador (DONE)
 * Harmony (DONE)
 * Manhattan (DONE)
-* Morpheus (IN PROGRESS)
-
-## 8 November - 12 November 2021
-* Olympia
-* Omega
-* Paradise
-* Poseidon
-* Prestige
-* Roma
-* Verona
+* Morpheus (DONE)
+* Olympia (IN PROGRESS)
+* Omega (IN PROGRESS)
+* Paradise (IN PROGRESS)
+* Poseidon (IN PROGRESS)
+* Prestige (IN PROGRESS)
+* Roma (IN PROGRESS)
+* Verona (IN PROGRESS)
