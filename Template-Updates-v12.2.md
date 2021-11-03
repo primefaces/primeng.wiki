@@ -24,5 +24,5 @@ Update of a template to PrimeNG 12.2 changes;
 * Paradise (DONE)
 * Poseidon (DONE)
 * Prestige (DONE)
-* Roma (IN PROGRESS)
+* Roma (DONE)
 * Verona (IN PROGRESS)
