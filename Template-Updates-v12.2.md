@@ -21,7 +21,7 @@ Update of a template to PrimeNG 12.2 changes;
 * Morpheus (DONE)
 * Olympia (DONE)
 * Omega (DONE)
-* Paradise (IN PROGRESS)
+* Paradise (DONE)
 * Poseidon (IN PROGRESS)
 * Prestige (IN PROGRESS)
 * Roma (IN PROGRESS)
