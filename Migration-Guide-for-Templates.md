@@ -12,7 +12,7 @@ Open package.json and update the PrimeNG dependency. For updating Angular, visit
 
 ### 2) SASS Theme
 
-Visit the [primeng-sass-theme](https://github.com/primefaces/primeng-sass-theme/releases) and download the release that matches the PrimeFaces version. Extract the contents of the bundle copy the **theme-base** folder, and update the theme-base folder at **/src/assets/layout/styles/theme/theme-base** with the new content. The final structure should be like the following;
+Visit the [primeng-sass-theme](https://github.com/primefaces/primeng-sass-theme/releases) and download the release that matches the PrimeNG version. Extract the contents of the bundle copy the **theme-base** folder, and update the theme-base folder at **/src/assets/layout/styles/theme/theme-base** with the new content. The final structure should be like the following;
 
 - /src/assets/layout/styles/theme/theme-base
     - _colors.scss
