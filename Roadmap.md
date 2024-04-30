@@ -1,1 +1,0 @@
-Roadmap has moved to [PrimeNG Website](http://www.primefaces.org/primeng/roadmap).
