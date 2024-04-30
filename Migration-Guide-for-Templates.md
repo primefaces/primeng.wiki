@@ -26,7 +26,7 @@ Visit the [primeng-sass-theme](https://github.com/primefaces/primeng-sass-theme/
 Final step is compiling the SASS to generate CSS. [Install SASS](https://sass-lang.com/install/) if you do not have sass at command line.
 
 ```
-sass --update src/main/webapp/resources:src/main/webapp/resources
+sass --update src/assets:src/assets
 ```
 
 If you receive compilation errors, it may be due to missing SASS variables. In this case add the missing variables and compile again.
