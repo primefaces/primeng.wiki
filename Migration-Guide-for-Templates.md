@@ -1,4 +1,4 @@
-**This guide covers updating templates up to version 17, PrimeNG v18 will have a new theming system.**
+**This guide covers updating templates up to version 17 only, PrimeNG v18+ will have a new theming system. Documentation for v18+ is in progress**
 
 Migration an application template to a newer version of PrimeNG requires updating the PrimeNG version and the designer folder to align the theme.
 
